@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050a18" />
+  <meta
+    name="description"
+    content="Portfolio of Sathish Kumar R — Aspiring Software Developer and B.Sc Computer Science student skilled in C, Python, HTML, and CSS."
+  />
+  <meta property="og:title" content="Sathish Kumar R | Aspiring Software Developer" />
+  <meta
+    property="og:description"
+    content="Explore the developer portfolio, skills, coursework, projects, and resume of Sathish Kumar R."
+  />
+  <meta property="og:type" content="website" />
+
+  <title>Sathish Kumar R | Aspiring Software Developer</title>
+
+  <!-- Inline SVG Favicon (no external asset needed) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%233b82f6'/%3E%3Cstop offset='100%25' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23071126'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='url(%23g)' stroke-width='2.5'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-weight='700' font-size='26' fill='%2322d3ee'%3ESR%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Typography: Space Grotesk (headings), Inter (body), JetBrains Mono (code accents) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Decorative Background Layers -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--one" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--two" aria-hidden="true"></div>
+
+  <!-- Skip Link for Accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =====================================================================
+       NAVIGATION BAR
+       ===================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Go to top">
+        <span class="brand-mark">&lt;<span data-bind="initials">SR</span>/&gt;</span>
+        <span class="brand-name" data-bind="name">Sathish Kumar R</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a
+          href="assets/Sathish_Kumar_Resume.pdf"
+          download="Sathish_Kumar_R_Resume.pdf"
+          class="nav-resume-btn"
+          data-resume-download
+        >
+          <svg class="icon-pdf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <path d="M9 15v-2h2a1 1 0 1 1 0 2H9zm0 0v2"></path>
+            <path d="M14 13v4"></path>
+          </svg>
+          <span>Resume</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ===================================================================
+         HERO SECTION
+         =================================================================== -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal is-visible">
+          <div class="status-badge" id="hero-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-bind="availabilityBadge">Open to Learning &amp; Software Opportunities</span>
+          </div>
+
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-title" data-bind="name">Sathish Kumar R</h1>
+          <p class="hero-role">
+            <span class="gradient-text" data-bind="role">Aspiring Software Developer</span>
+          </p>
+          <p class="hero-tagline" data-bind="heroTagline">
+            B.Sc Computer Science student building strong foundations in C, Python, and web development — focused on writing clean, reliable software.
+          </p>
+
+          <!-- Primary Resume Actions (Hero) -->
+          <div class="hero-actions">
+            <a
+              href="assets/Sathish_Kumar_Resume.pdf"
+              download="Sathish_Kumar_R_Resume.pdf"
+              class="btn btn-primary btn-resume"
+              data-resume-download
+            >
+              <svg class="icon-pdf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="12" y1="12" x2="12" y2="18"></line>
+                <polyline points="9 15 12 18 15 15"></polyline>
+              </svg>
+              <span data-resume-label="hero">Download My Resume</span>
+              <span class="pdf-chip" aria-hidden="true">PDF</span>
+            </a>
+
+            <a
+              href="assets/Sathish_Kumar_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+              data-resume-view
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+              <span data-resume-label="view">View Resume</span>
+            </a>
+          </div>
+
+          <!-- Secondary Links -->
+          <div class="hero-links">
+            <a href="#projects" class="text-link">
+              <span>Explore Projects</span>
+              <svg class="btn-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a
+              href="https://github.com/sathishram0743-hub"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-link"
+              data-github-link
+            >
+              <svg class="btn-icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.11.79-.25.79-.55v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.98 10.98 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Developer Code Snapshot Card (Auto-synced from portfolio-data.js) -->
+        <div class="hero-visual reveal is-visible">
+          <div class="code-card" aria-label="Developer profile summary">
+            <div class="code-card-header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <span class="code-filename">developer-profile.js</span>
+              <span class="code-lang">JS</span>
+            </div>
+            <pre class="code-body" id="hero-code-preview"><code><span class="tk-kw">const</span> <span class="tk-var">developer</span> <span class="tk-op">=</span> {
+  <span class="tk-key">name</span>: <span class="tk-str">"Sathish Kumar R"</span>,
+  <span class="tk-key">role</span>: <span class="tk-str">"Aspiring Software Developer"</span>,
+  <span class="tk-key">education</span>: <span class="tk-str">"B.Sc Computer Science"</span>,
+  <span class="tk-key">programming</span>: [<span class="tk-str">"C"</span>, <span class="tk-str">"Python"</span>],
+  <span class="tk-key">webSkills</span>: [<span class="tk-str">"HTML"</span>, <span class="tk-str">"CSS"</span>],
+  <span class="tk-key">project</span>: <span class="tk-str">"Student Management System"</span>
+};</code></pre>
+            <div class="code-card-footer">
+              <span class="code-status">
+                <span class="status-dot status-dot--cyan" aria-hidden="true"></span>
+                Editable via portfolio-data.js
+              </span>
+              <span class="code-meta" id="hero-project-count">1 Project</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span>Scroll</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </a>
+    </section>
+
+    <!-- ===================================================================
+         ABOUT & RESUME SECTION
+         =================================================================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / About Me</span>
+          <h2 class="section-title" id="about-heading">Building fundamentals through practical code.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-content reveal">
+            <div id="about-paragraphs" class="about-paragraphs">
+              <p>
+                I am Sathish Kumar R, an aspiring software developer pursuing B.Sc Computer Science. I enjoy turning core programming concepts into structured, practical applications.
+              </p>
+              <p>
+                My current focus spans programming in C and Python, web fundamentals with HTML and CSS, and academic coursework covering Java, DBMS, and Operating Systems.
+              </p>
+            </div>
+
+            <div class="highlights-grid" id="about-highlights">
+              <!-- Populated dynamically from portfolio-data.js -->
+            </div>
+          </div>
+
+          <!-- Dedicated Resume Download & View Panel -->
+          <aside class="resume-card reveal" aria-labelledby="resume-card-title">
+            <div class="resume-card-top">
+              <div class="pdf-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="8" y1="13" x2="16" y2="13"></line>
+                  <line x1="8" y1="17" x2="13" y2="17"></line>
+                </svg>
+                <span>PDF</span>
+              </div>
+              <div>
+                <h3 id="resume-card-title" class="resume-card-title">Resume</h3>
+                <p class="resume-filename" id="resume-filename-label">Sathish_Kumar_R_Resume.pdf</p>
+              </div>
+            </div>
+
+            <p class="resume-card-desc">
+              Download a copy of my resume directly to your device or open the PDF in a new browser tab to review my education, skills, and project details.
+            </p>
+
+            <!-- Shown ONLY if an HTTP check detects assets/Sathish_Kumar_Resume.pdf is not placed yet -->
+            <div class="resume-status-notice" id="resume-status-notice" role="status" hidden>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="8" x2="12" y2="12"></line>
+                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+              </svg>
+              <span id="resume-status-text">
+                Resume PDF not found yet. Add your actual file at <code>assets/Sathish_Kumar_Resume.pdf</code> to enable downloads.
+              </span>
+            </div>
+
+            <div class="resume-card-actions">
+              <a
+                href="assets/Sathish_Kumar_Resume.pdf"
+                download="Sathish_Kumar_R_Resume.pdf"
+                class="btn btn-primary btn-full btn-resume"
+                data-resume-download
+              >
+                <svg class="icon-pdf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="12" y1="12" x2="12" y2="18"></line>
+                  <polyline points="9 15 12 18 15 15"></polyline>
+                </svg>
+                <span data-resume-label="about">Download Resume</span>
+              </a>
+
+              <a
+                href="assets/Sathish_Kumar_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-full"
+                data-resume-view
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+                <span data-resume-label="view">View Resume</span>
+              </a>
+            </div>
+
+            <p class="resume-helper-note" id="resume-helper-note">
+              PDF format • Saves as Sathish_Kumar_R_Resume.pdf or opens in a new tab.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SKILLS & COURSEWORK SECTION
+         =================================================================== -->
+    <section id="skills" class="section section--alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Technical Skills</span>
+          <h2 class="section-title">Skills &amp; Coursework</h2>
+          <p class="section-subtitle">
+            Core programming languages, web fundamentals, and computer science coursework.
+          </p>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Populated dynamically from portfolio-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PROJECTS SECTION
+         =================================================================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header section-header--row reveal">
+          <div>
+            <span class="section-eyebrow">03 / Projects</span>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">
+              Practical software builds focused on clean structure and core functionality.
+            </p>
+          </div>
+          <span class="count-pill" id="projects-count-pill">1 Project</span>
+        </div>
+
+        <!-- Filter tabs automatically appear when portfolio-data.js has 2+ categories -->
+        <div class="filter-bar" id="project-filters" role="group" aria-label="Filter projects" hidden></div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Populated dynamically from portfolio-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         EDUCATION SECTION
+         =================================================================== -->
+    <section id="education" class="section section--alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Education</span>
+          <h2 class="section-title">Academic Background</h2>
+        </div>
+
+        <div class="education-list" id="education-list">
+          <!-- Populated dynamically from portfolio-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CONTACT SECTION
+         =================================================================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-copy">
+            <span class="section-eyebrow">05 / Contact</span>
+            <h2 class="section-title" id="contact-heading">Let's connect and build something useful.</h2>
+            <p class="contact-desc" id="contact-description">
+              You can explore my code and future projects on GitHub, or view and download my resume above.
+            </p>
+
+            <div class="contact-actions">
+              <a
+                href="assets/Sathish_Kumar_Resume.pdf"
+                download="Sathish_Kumar_R_Resume.pdf"
+                class="btn btn-primary btn-resume"
+                data-resume-download
+              >
+                <svg class="icon-pdf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="12" y1="12" x2="12" y2="18"></line>
+                  <polyline points="9 15 12 18 15 15"></polyline>
+                </svg>
+                <span data-resume-label="about">Download Resume</span>
+              </a>
+              <a
+                href="assets/Sathish_Kumar_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+                data-resume-view
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                <span data-resume-label="view">View Resume</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-links-grid" id="contact-links-grid">
+            <!-- Populated dynamically from portfolio-data.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <span class="brand-mark">&lt;<span data-bind="initials">SR</span>/&gt;</span>
+        <span class="footer-copy">
+          &copy; <span id="current-year">2026</span> <span data-bind="name">Sathish Kumar R</span>.
+        </span>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a
+          href="https://github.com/sathishram0743-hub"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-github-link
+        >GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification for copy-email feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Load editable content first, then UI rendering & interactions -->
+  <script src="portfolio-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
