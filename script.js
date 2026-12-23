@@ -141,7 +141,7 @@
      ------------------------------------------------------------------------ */
   function setupResumeLinks() {
     const resume = data.resume || {};
-    const filePath = String(resume.filePath || "assets/Sathish_Kumar_Resume.pdf").trim();
+    const filePath = String(resume.filePath || "Sathish_Kumar_Resume.pdf").trim();
     const downloadFilename = String(
       resume.downloadFilename || "Sathish_Kumar_R_Resume.pdf"
     ).trim();
