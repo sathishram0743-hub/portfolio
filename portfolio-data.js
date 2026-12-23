@@ -38,7 +38,7 @@ const portfolioData = {
   // - downloadFilename: the filename saved when a visitor clicks Download
   // - openInNewTab: keeps "View Resume" opening the PDF in a new browser tab
   resume: {
-    filePath: "assets/Sathish_Kumar_Resume.pdf",
+    filePath: "Sathish_Kumar_Resume.pdf",
     downloadFilename: "Sathish_Kumar_R_Resume.pdf",
     heroButtonLabel: "Download My Resume",
     aboutButtonLabel: "Download Resume",
